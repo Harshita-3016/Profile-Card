@@ -1,16 +1,61 @@
-# React + Vite
+# 🇮🇳 Modern Indian Profile Card (React & React Native)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A premium, high-performance profile card component built with **React** (for the web) and **React Native** (for mobile apps). This project showcases a modern, "Bharat-scale" design aesthetic featuring Glassmorphism, Indian-inspired color palettes, and professional typography.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **💎 Premium Glassmorphism**: A sleek, frosted-glass effect using CSS `backdrop-filter`.
+- **🧡 Indian Theme**: A vibrant color palette inspired by Saffron (#FF9933) and Deep Green (#138808), reflecting modern Indian professional identity.
+- **📱 Hybrid Design**: Includes code for both **React Native** (View, Image, Text, StyleSheet) and **React Web**.
+- **🖼️ High-Quality Assets**: Features a custom-generated, professional profile portrait for "Arjun Sharma," a Lead Software Architect.
+- **⚡ Fast & Lightweight**: Powered by **Vite** and **SWC** for a lightning-fast development experience.
+- **🖋️ Modern Typography**: Utilizes the **Inter** font family for a clean and professional look.
 
-## React Compiler
+## 🚀 Getting Started
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+To run the web version locally:
 
-## Expanding the ESLint configuration
+1.  **Clone the repository**:
+    ```bash
+    git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+    cd YOUR_REPO_NAME
+    ```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+2.  **Install dependencies**:
+    ```bash
+    npm install
+    ```
+
+3.  **Start the development server**:
+    ```bash
+    npm run dev
+    ```
+
+4.  **View the app**:
+    Open [http://localhost:5173/](http://localhost:5173/) in your browser.
+
+## 📱 React Native Usage
+
+The mobile implementation is designed to be copy-pasted directly into your React Native projects. 
+
+Key Native Components Used:
+- `View`: Our main card container.
+- `Image`: Displays the profile picture with soft borders.
+- `Text`: Shows the name, designation, and bio.
+- `StyleSheet`: Handles padding, alignment, border-radius, and shadows.
+
+---
+
+## 🛠️ Built With
+
+- **React / React Native**
+- **Vite** (Frontend Build Tool)
+- **Vanilla CSS** (with Glassmorphism techniques)
+- **Inter Font** (via Google Fonts)
+
+## 👤 Author
+
+**Arjun Sharma** (Sample Profile)
+
+> [!NOTE]
+> This project was built to demonstrate how to create visually stunning components that feel premium and modern while honoring cultural identity.

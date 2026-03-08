@@ -1,7 +1,8 @@
 {
-  "name": "react",
+  "name": "indian-modern-profile-card",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "description": "A premium, modern Indian profile card component with Glassmorphism for React and React Native.",
   "type": "module",
   "scripts": {
     "dev": "vite",
